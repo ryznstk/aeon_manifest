@@ -13,7 +13,7 @@
     <remove-project name="vendor_synkaeon" />
     <remove-project name="vendor_themes" />
 
-    <project name="ryznstk/frameworks_base_aeon"
+    <project name="Synkaeon-Fork/frameworks_base"
         path="frameworks/base"
         remote="github"
         revision="cnb-q2" />
