@@ -80,7 +80,7 @@
         remote="github"
         revision="qpr2-401" />
 
-    <project name="khargosxh18/kernel_xiaomi_sm8635-modules"
+    <project name="ryznstk/xiaomi_sm8635-modules"
         path="kernel/xiaomi/sm8635-modules"
         remote="github"
         revision="lineage-24.0"
