@@ -93,7 +93,7 @@
         clone-depth="1" />
 
     <!-- RisingOS LockStyles -->
-    <project name="RisingOS-Revived/android_packages_apps_LockStyles"
+    <project name="ryznstk/android_packages_apps_LockStyles"
         path="packages/apps/LockStyles"
         remote="github"
         revision="seventeen-qpr2" />
